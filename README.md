@@ -21,4 +21,4 @@ Una implementación del clásico juego Sudoku que se ejecuta directamente en la 
 1. Clona el repositorio:
 
 ```bash
-git clone https://github.com/seiroro24-gif/Sudoku_java.git
+git clone https://github.com/seiroro24-gif/Sudoku-Java.git
